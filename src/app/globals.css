@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+@import "tailwindcss"; /* <--- Tailwind v4 এর জন্য এটি */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f1f5f9; /* হালকা গ্রে ব্যাকগ্রাউন্ড */
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+/* স্ক্রলবার ডিজাইন */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+
+/* প্রিন্ট সেটিংস */
+@media print {
+  body * { visibility: hidden; }
+  .token-print-container, .token-print-container * { visibility: visible; }
+  .token-print-container {
+    position: absolute;
+    left: 0; top: 0; margin: 0;
+    width: 100% !important; max-width: 100%;
+    border: 2px solid black !important; box-shadow: none !important;
+  }
+  .no-print { display: none !important; }
+  @page { margin: 0.5cm; size: auto; }
+}
