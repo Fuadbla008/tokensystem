@@ -31,6 +31,7 @@ export default function Login() {
         <div className="text-center mb-8 flex flex-col items-center">
           <div className="bg-blue-600 p-3 rounded-xl text-white mb-4 shadow-lg shadow-blue-200"><Truck size={32} /></div>
           <h2 className="text-2xl font-extrabold text-slate-800">Token System</h2>
+          <h4 className="text-sm font-extrabold text-slate-800">Developed by Fuad - mdbarkatislamfuad@gmail.com</h4>
           <p className="text-slate-500 text-sm mt-1">আপনার অ্যাকাউন্টে লগইন করুন</p>
         </div>
 
