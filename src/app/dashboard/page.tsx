@@ -97,6 +97,7 @@ export default function Dashboard() {
         <div className="flex items-center gap-3">
           <div className="bg-blue-600 p-1.5 rounded-md text-white"><Truck size={20} /></div>
           <h1 className="text-lg font-bold text-slate-800">Token System</h1>
+          <h4 className="text-lg font-bold text-slate-800">Developed by Fuad - mdbarkatislamfuad@gmail.com</h4>
         </div>
         <div className="flex items-center gap-6">
           <span className="text-sm font-semibold text-slate-700 bg-slate-100 px-3 py-1.5 rounded-md border border-slate-200">
